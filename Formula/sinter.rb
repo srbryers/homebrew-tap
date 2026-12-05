@@ -1,9 +1,9 @@
 class Sinter < Formula
   desc "Metal 4 persistent LLM inference engine for Apple Silicon"
   homepage "https://github.com/srbryers/sinter"
-  url "https://github.com/srbryers/sinter/releases/download/v0.6.0/sinter-v0.6.0-aarch64-apple-darwin.tar.gz"
-  version "0.6.0"
-  sha256 "abbfa09525de7c3e33691a8ebe2a243aa4d0259fbd9e3ef6c8d3092a34c7d1d4"
+  url "https://github.com/srbryers/sinter/releases/download/v0.7.0/sinter-v0.7.0-aarch64-apple-darwin.tar.gz"
+  version "0.7.0"
+  sha256 "2be5d36649d4e2021480355c4828b452ac3a84ab45fe861c6459e84e3eec60ca"
   license "MIT"
 
   depends_on :macos
