@@ -7,8 +7,8 @@ class Sinter < Formula
   depends_on :macos
   depends_on arch: :arm64
 
-  url "https://github.com/srbryers/sinter/releases/download/v0.19.0/sinter-v0.19.0-aarch64-apple-darwin.tar.gz"
-  sha256 "a718e2e06f9cb4cc4482ec65eff0ecea6b595379eacd04657be0335adf7451a4"
+  url "https://github.com/srbryers/sinter/releases/download/v0.20.0/sinter-v0.20.0-aarch64-apple-darwin.tar.gz"
+  sha256 "a589456cf6eeea02f05a2eacce8e2e59e88096abf0dea50ee5f93f0201d65b32"
 
   def install
     bin.install "sinter"
