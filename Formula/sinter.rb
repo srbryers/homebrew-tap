@@ -1,14 +1,14 @@
 class Sinter < Formula
   desc "Pure Rust and hand-fused Metal 4 persistent LLM inference engine for Apple Silicon"
   homepage "https://github.com/srbryers/sinter"
-  version "0.23.0"
+  version "0.24.0"
   license "MIT"
 
   depends_on :macos
   depends_on arch: :arm64
 
-  url "https://github.com/srbryers/sinter/releases/download/v0.23.0/sinter-v0.23.0-aarch64-apple-darwin.tar.gz"
-  sha256 "605b9cf546d8d4e27bad76d9d2c5a0312f3e1d6b67c3293debb9177512210662"
+  url "https://github.com/srbryers/sinter/releases/download/v0.24.0/sinter-v0.24.0-aarch64-apple-darwin.tar.gz"
+  sha256 "85f961ead5b0093ea4b6090ebca3754044c2f1678b0112142e9cdf7726c1b6c7"
 
   def install
     bin.install "sinter"
